@@ -1,0 +1,774 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.wedding-page {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 35px 20px;
+
+    background:
+        linear-gradient(
+            rgba(20, 15, 12, 0.48),
+            rgba(20, 15, 12, 0.58)
+        ),
+        url("../assets/athu2.jpg.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    text-align: center;
+    color: white;
+    font-family: Georgia, serif;
+}
+
+/* Couple Section */
+
+.couple-section {
+    padding: 30px 10px;
+}
+
+.save-label {
+    display: inline-block;
+    padding: 8px 25px;
+    border: 1px solid white;
+    border-radius: 25px;
+    color: white;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.welcome-text {
+    color: #f5e5d5;
+    font-size: 15px;
+    letter-spacing: 3px;
+}
+
+.invitation-heading {
+    color: #ffffff;
+    font-size: 24px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+.name-details {
+    margin: 20px 0;
+}
+
+.person-label {
+    color: #f5d4b7;
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.couple-names {
+    color: white;
+    font-size: 50px;
+    font-weight: normal;
+    margin: 8px 0;
+}
+
+.and-label {
+    display: block;
+    color: #f5d4b7;
+    font-size: 30px;
+}
+
+.couple-message {
+    max-width: 500px;
+    margin: 20px auto;
+    color: #fff4e9;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.flower-divider {
+    color: #f5d4b7;
+    font-size: 25px;
+    letter-spacing: 8px;
+    margin: 20px 0;
+}
+
+/* Center Countdown */
+
+.countdown-container {
+    width: 100%;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px 20px;
+
+    text-align: center;
+    background: rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+.countdown-container h2 {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.countdown-boxes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    width: 110px;
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(80, 42, 35, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+}
+
+.time-box h1 {
+    color: white;
+    font-size: 38px;
+    margin: 0;
+}
+
+.time-box p {
+    color: white;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+
+.wedding-started {
+    color: white;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+/* Wedding Details */
+
+.wedding-details {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px 15px;
+    background: rgba(40, 25, 20, 0.45);
+    border-radius: 15px;
+}
+
+.wedding-details h2,
+.evening-section h2 {
+    color: #ffe0c4;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.detail-item {
+    margin: 25px 0;
+}
+
+.detail-item span {
+    font-size: 28px;
+    color: #ffe0c4;
+}
+
+.detail-item h3 {
+    color: white;
+    font-size: 19px;
+    margin: 8px 0;
+}
+
+.detail-item p {
+    color: #f5e5d5;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Evening Function */
+
+.evening-section {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px 15px;
+    background: rgba(40, 25, 20, 0.5);
+    border-radius: 15px;
+}
+
+.evening-section p {
+    color: white;
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+.evening-section h3 {
+    color: #ffe0c4;
+    font-size: 20px;
+}
+
+/* Footer */
+
+.wedding-footer {
+    padding: 25px 10px;
+}
+
+.wedding-footer h2 {
+    color: #ffe0c4;
+    font-style: italic;
+    font-size: 30px;
+}
+
+.wedding-footer p {
+    color: white;
+    margin: 15px 0;
+    line-height: 1.7;
+}
+
+.wedding-footer h3 {
+    color: #ffe0c4;
+    font-size: 25px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .wedding-page {
+        padding: 20px 12px;
+        background-attachment: scroll;
+    }
+
+    .couple-names {
+        font-size: 38px;
+    }
+
+    .invitation-heading {
+        font-size: 20px;
+    }
+
+    .countdown-container {
+        padding: 25px 10px;
+    }
+
+    .countdown-container h2 {
+        font-size: 21px;
+    }
+
+    .countdown-boxes {
+        gap: 8px;
+    }
+
+    .time-box {
+        width: 72px;
+        min-height: 85px;
+    }
+
+    .time-box h1 {
+        font-size: 27px;
+    }
+
+    .time-box p {
+        font-size: 10px;
+    }
+
+    .detail-item h3 {
+        font-size: 16px;
+    }
+}
+/* Wedding Song */
+
+.song-section {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px 15px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid #d8c4e8;
+    border-radius: 15px;
+}
+
+.song-section h2 {
+    color: #79578f;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.song-section p {
+    color: #806d88;
+    margin-bottom: 18px;
+}
+
+.song-section audio {
+    width: 100%;
+    max-width: 350px;
+}
+.song-section button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #79578f;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.open-invitation {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #4b2818, #9b5528, #d58a3c);
+}
+
+.invitation-card {
+    width: 100%;
+    max-width: 500px;
+    padding: 45px 25px;
+    text-align: center;
+    background: #fff5e6;
+    border: 3px solid #c47a32;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(40, 20, 10, 0.3);
+}
+
+.open-save-label {
+    color: #9b5528;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.open-flower {
+    color: #d58a3c;
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.invitation-card h2 {
+    color: #65351e;
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+.open-together {
+    color: #93603c;
+    margin-top: 25px;
+}
+
+.invitation-card h1 {
+    color: #783f20;
+    font-family: Georgia, serif;
+    font-size: 45px;
+    margin: 8px 0;
+}
+
+.open-and {
+    display: block;
+    color: #d17b2e;
+    font-size: 30px;
+}
+
+.open-divider {
+    color: #d17b2e;
+    margin: 25px 0;
+    letter-spacing: 8px;
+}
+
+.open-date {
+    color: #783f20;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.open-message {
+    color: #93603c;
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+.open-button {
+    margin-top: 15px;
+    padding: 14px 30px;
+    border: 2px solid #e3a052;
+    border-radius: 30px;
+    background: #8b451f;
+    color: #fff5e6;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.open-button:hover {
+    background: #c16a29;
+    transform: scale(1.05);
+}
+
+@media (max-width: 480px) {
+    .invitation-card {
+        padding: 35px 18px;
+    }
+
+    .invitation-card h1 {
+        font-size: 38px;
+    }
+}
+
+/* Invitation entrance animation */
+.invitation-card {
+    position: relative;
+    overflow: hidden;
+    animation: cardAppear 1s ease forwards;
+    transform-origin: center;
+}
+
+@keyframes cardAppear {
+    0% {
+        opacity: 0;
+        transform: translateY(60px) scale(0.8);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Card content */
+.card-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Envelope flap */
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(135deg, #d58a3c, #8b451f);
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top;
+    z-index: 3;
+    transition: transform 1.2s ease;
+    pointer-events: none;
+}
+
+/* Hide flap initially after entrance */
+.envelope-flap {
+    opacity: 0;
+}
+
+/* Opening animation */
+.open-invitation.opening .envelope-flap {
+    opacity: 1;
+    transform: rotateX(180deg);
+}
+
+.open-invitation.opening .invitation-card {
+    animation: invitationOpen 1.8s ease forwards;
+}
+
+@keyframes invitationOpen {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(0.7) translateY(-100px);
+        opacity: 0;
+    }
+}
+
+/* Main wedding page entrance */
+.wedding-page {
+    animation: weddingPageAppear 1.2s ease;
+}
+
+@keyframes weddingPageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.open-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.open-invitation {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(
+        135deg,
+        #4b2818,
+        #9b5528,
+        #d58a3c
+    );
+    overflow: hidden;
+}
+
+/* Letter Box */
+.letter-box {
+    width: 100%;
+    max-width: 430px;
+    height: 550px;
+    position: relative;
+    perspective: 1000px;
+    animation: letterAppear 1.2s ease;
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(100px) scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Envelope Back */
+.envelope-back {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 300px;
+    background: #b86c2c;
+    border-radius: 8px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Letter Paper */
+.letter-paper {
+    position: absolute;
+    left: 5%;
+    bottom: 40px;
+    width: 90%;
+    height: 460px;
+    padding: 25px 15px;
+    text-align: center;
+    background: #fff5e6;
+    border: 2px solid #d58a3c;
+    border-radius: 5px;
+    z-index: 2;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    transition: transform 1.5s ease;
+}
+
+.open-save-label {
+    color: #9b5528;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.open-flower {
+    color: #d58a3c;
+    font-size: 35px;
+    margin: 8px 0;
+}
+
+.letter-paper h2 {
+    color: #65351e;
+    font-family: Georgia, serif;
+    font-size: 23px;
+}
+
+.open-together {
+    color: #93603c;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+.letter-paper h1 {
+    color: #783f20;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 5px 0;
+}
+
+.open-and {
+    display: block;
+    color: #d17b2e;
+    font-size: 25px;
+}
+
+.open-divider {
+    color: #d17b2e;
+    margin: 12px 0;
+    letter-spacing: 5px;
+}
+
+.open-date {
+    color: #783f20;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.open-button {
+    margin-top: 18px;
+    padding: 12px 25px;
+    border: 2px solid #e3a052;
+    border-radius: 25px;
+    background: #8b451f;
+    color: #fff5e6;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Envelope Front */
+.envelope-front {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 260px;
+    background: linear-gradient(
+        145deg,
+        #d58a3c,
+        #8b451f
+    );
+    clip-path: polygon(
+        0 0,
+        50% 55%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+    z-index: 4;
+    border-radius: 0 0 8px 8px;
+    pointer-events: none;
+}
+
+/* Envelope Flap */
+.envelope-flap {
+    position: absolute;
+    top: 250px;
+    width: 100%;
+    height: 250px;
+    background: #b86c2c;
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 100%
+    );
+    transform-origin: top;
+    transition: transform 1s ease;
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* Seal */
+.envelope-seal {
+    position: absolute;
+    bottom: 115px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #713b20;
+    color: #ffdfaa;
+    border: 3px solid #e4a45c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    z-index: 6;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    transition: opacity 0.4s ease;
+}
+
+/* Opening Animation */
+.open-invitation.opening .envelope-flap {
+    transform: rotateX(180deg);
+}
+
+.open-invitation.opening .envelope-seal {
+    opacity: 0;
+}
+
+.open-invitation.opening .letter-paper {
+    transform: translateY(-300px);
+}
+
+.open-invitation.opening .letter-box {
+    animation: boxFade 1.8s ease forwards;
+}
+
+@keyframes boxFade {
+    70% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+}
+
+@media (max-width: 480px) {
+    .letter-box {
+        max-width: 340px;
+        height: 500px;
+    }
+
+    .letter-paper {
+        height: 420px;
+    }
+
+    .letter-paper h1 {
+        font-size: 34px;
+    }
+
+    .envelope-back {
+        height: 270px;
+    }
+
+    .envelope-front {
+        height: 230px;
+    }
+
+    .envelope-flap {
+        top: 230px;
+        height: 220px;
+    }
+}
+.open-button {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    background: #783f20;
+    color: #fff5e6;
+    border: 2px solid #e4a45c;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    white-space: nowrap;
+}
