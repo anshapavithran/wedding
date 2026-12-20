@@ -1,21 +1,19 @@
 
-import React, { useEffect, useState, useRef } from "react";
+import React, { useEffect, useState, useRef, useCallback } from "react";
 import "./Countdown.css";
 import weddingSong from "../assets/song.mp3";
 
 export default function Countdown({ weddingDate }) {
 const [isOpening, setIsOpening] = useState(false);
     const audioRef = useRef(null);
-    const [isPlaying, setIsPlaying] = useState(false);
-    const [showInvitation, setShowInvitation] = useState(false);
 
-    // Open Invitation and Play Song
+    const [showInvitation, setShowInvitation] = useState(false);
    const openInvitation = async () => {
     const audio = audioRef.current;
 
     try {
         await audio.play();
-        setIsPlaying(true);
+       
     } catch (error) {
         console.log("Song could not play:", error);
     }
@@ -27,40 +25,39 @@ const [isOpening, setIsOpening] = useState(false);
     }, 1800);
 };
 
-    // Calculate Countdown
-    const calculateTime = () => {
-        const targetDate = new Date(weddingDate).getTime();
-        const currentDate = new Date().getTime();
-        const difference = targetDate - currentDate;
+    const calculateTime = useCallback(() => {
+    const targetDate = new Date(weddingDate).getTime();
+    const currentDate = new Date().getTime();
+    const difference = targetDate - currentDate;
 
-        if (difference <= 0) {
-            return {
-                days: 0,
-                hours: 0,
-                minutes: 0,
-                seconds: 0,
-                completed: true
-            };
-        }
-
+    if (difference <= 0) {
         return {
-            days: Math.floor(difference / (1000 * 60 * 60 * 24)),
-            hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
-            minutes: Math.floor((difference / (1000 * 60)) % 60),
-            seconds: Math.floor((difference / 1000) % 60),
-            completed: false
+            days: 0,
+            hours: 0,
+            minutes: 0,
+            seconds: 0,
+            completed: true
         };
+    }
+
+    return {
+        days: Math.floor(difference / (1000 * 60 * 60 * 24)),
+        hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
+        minutes: Math.floor((difference / (1000 * 60)) % 60),
+        seconds: Math.floor((difference / 1000) % 60),
+        completed: false
     };
+}, [weddingDate]);
 
     const [timeLeft, setTimeLeft] = useState(calculateTime);
 
-    useEffect(() => {
-        const timer = setInterval(() => {
-            setTimeLeft(calculateTime());
-        }, 1000);
+   useEffect(() => {
+    const timer = setInterval(() => {
+        setTimeLeft(calculateTime());
+    }, 1000);
 
-        return () => clearInterval(timer);
-    }, [weddingDate]);
+    return () => clearInterval(timer);
+}, [calculateTime]);
 
     return (
         <>
