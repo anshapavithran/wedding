@@ -178,7 +178,7 @@
     margin: 25px 0;
 }
 
-.detail-item span {
+.detail-item > span {
     font-size: 28px;
     color: #ffe0c4;
 }
@@ -771,4 +771,46 @@
     border-radius: 30px;
     cursor: pointer;
     white-space: nowrap;
+}
+
+/* Standard Wedding Location Button */
+.wedding-details .location-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+    padding: 12px 26px;
+    background: #fff5e6;
+    color: #783f20;
+    border: 1px solid #d58a3c;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.wedding-details .location-link span {
+    font-size: 15px;
+    color: #783f20;
+}
+
+.wedding-details .direction-icon {
+    font-size: 20px;
+    color: #9b5528;
+}
+
+.wedding-details .location-link:hover {
+    background: #9b5528;
+    color: #fff5e6;
+    border-color: #9b5528;
+    transform: translateY(-2px);
+}
+
+.wedding-details .location-link:hover span,
+.wedding-details .location-link:hover .direction-icon {
+    color: #fff5e6;
 }

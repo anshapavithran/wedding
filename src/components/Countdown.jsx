@@ -2,7 +2,7 @@
 import React, { useEffect, useState, useRef, useCallback } from "react";
 import "./Countdown.css";
 import weddingSong from "../assets/song.mp3";
-
+import { FaDirections } from "react-icons/fa";
 export default function Countdown({ weddingDate }) {
 const [isOpening, setIsOpening] = useState(false);
     const audioRef = useRef(null);
@@ -131,142 +131,190 @@ const [isOpening, setIsOpening] = useState(false);
 
 ) : (
 
-                <div className="wedding-page">
+              
+<div className="wedding-page">
 
-                    <div className="couple-section">
+    {/* Invitation Header */}
+    <div className="couple-section">
 
-                        <p className="save-label">SAVE THE DATE</p>
+        <p className="save-label">SAVE THE DATE</p>
 
-                        <p className="welcome-text">
-                            Together with our families
-                        </p>
+        <div className="flower-divider">❀ ❀ ❀</div>
 
-                        <p className="invitation-heading">
-                            THE WEDDING OF
-                        </p>
+        <p className="welcome-text">
+            Together with our families
+        </p>
 
-                        <div className="name-details">
+        <h2 className="invitation-heading">
+            WEDDING INVITATION
+        </h2>
 
-                            <p className="person-label">BRIDE</p>
-                            <h1 className="couple-names">Athira</h1>
+        <div className="couple-message">
 
-                            <span className="and-label">&</span>
+            <p>
+                Mr. P. Sathyan & Mrs. Sajitha T
+                cordially invite you to grace the
+                auspicious occasion of the wedding
+                of their beloved daughter
+            </p>
 
-                            <p className="person-label">GROOM</p>
-                            <h1 className="couple-names">Sreelekh</h1>
+            <h1 className="couple-names">Athira</h1>
 
-                        </div>
+            <span className="and-label">&</span>
 
-                        <p className="couple-message">
-                            Two hearts, one beautiful journey.
-                            We warmly invite you to celebrate
-                            our special day.
-                        </p>
+            <h1 className="couple-names">Sreelekh</h1>
 
-                        <div className="flower-divider">
-                            ❀ ❀ ❀
-                        </div>
+            <p className="family-details">
+                Son of Mr. Prasanthan K & Mrs. Seetha M
+                <br />
+                Manalvattam, Kuniyil House, Thiruvangad
+            </p>
 
-                    </div>
+        </div>
 
+        <div className="flower-divider">❀ ❀ ❀</div>
 
-                    <div className="countdown-container text-center">
+        <p className="couple-message">
+            Two hearts, two families, one beautiful
+            beginning. Your presence and blessings
+            will make our celebration truly memorable.
+        </p>
 
-                        <h2>Counting Down to Our Big Day</h2>
+    </div>
 
-                        {timeLeft.completed ? (
+    {/* Countdown */}
+    <div className="countdown-container text-center">
 
-                            <h3 className="wedding-started">
-                                Our Wedding Day Has Arrived!
-                            </h3>
+        <h2>Counting Down to Our Big Day</h2>
 
-                        ) : (
+        {timeLeft.completed ? (
+            <h3 className="wedding-started">
+                Our Wedding Day Has Arrived!
+            </h3>
+        ) : (
+            <div className="countdown-boxes">
 
-                            <div className="countdown-boxes">
-
-                                <div className="time-box">
-                                    <h1>{timeLeft.days}</h1>
-                                    <p>Days</p>
-                                </div>
-
-                                <div className="time-box">
-                                    <h1>{timeLeft.hours}</h1>
-                                    <p>Hours</p>
-                                </div>
-
-                                <div className="time-box">
-                                    <h1>{timeLeft.minutes}</h1>
-                                    <p>Minutes</p>
-                                </div>
-
-                                <div className="time-box">
-                                    <h1>{timeLeft.seconds}</h1>
-                                    <p>Seconds</p>
-                                </div>
-
-                            </div>
-
-                        )}
-
-                    </div>
-
-                    <div className="wedding-details">
-
-                        <h2>Wedding Ceremony</h2>
-
-                        <div className="detail-item">
-                            <span>❀</span>
-                            <h3>Monday, 28 December 2026</h3>
-                            <p>Wedding Date</p>
-                        </div>
-
-                        <div className="detail-item">
-                            <span>◷</span>
-                            <h3>12:00 PM - 12:30 PM</h3>
-                            <p>Muhurtham</p>
-                        </div>
-
-                        <div className="detail-item">
-                            <span>⌖</span>
-                            <h3>Our Residence</h3>
-                            <p>
-                               SreeLakshmi,
-                               kallulathil,(PO)Vadakumbad
-                            </p>
-                        </div>
-
-                    </div>
-
-                    <div className="evening-section">
-
-                        <h2>Evening Function</h2>
-
-                        <p>Sunday, 27 December 2026</p>
-
-                        <h3>4:00 PM - 9:00 PM</h3>
-
-                        <p>Our Residence</p>
-
-                    </div>
-
-                    <div className="wedding-footer">
-
-                        <div className="flower-divider">
-                            ❀ ❀ ❀
-                        </div>
-
-                        <h2>With Love</h2>
-
-                        <p>
-                            Your presence will make our
-                            special day more memorable.
-                        </p>
-
-                        <h3>Athira & Sreelekh</h3>
-
-                    </div>
-
+                <div className="time-box">
+                    <h1>{timeLeft.days}</h1>
+                    <p>Days</p>
                 </div>
+
+                <div className="time-box">
+                    <h1>{timeLeft.hours}</h1>
+                    <p>Hours</p>
+                </div>
+
+                <div className="time-box">
+                    <h1>{timeLeft.minutes}</h1>
+                    <p>Minutes</p>
+                </div>
+
+                <div className="time-box">
+                    <h1>{timeLeft.seconds}</h1>
+                    <p>Seconds</p>
+                </div>
+
+            </div>
+        )}
+
+    </div>
+
+    {/* Wedding Ceremony */}
+    <div className="wedding-details">
+
+        <div className="flower-divider">❀</div>
+
+        <h2>Wedding Ceremony</h2>
+
+        <div className="detail-item">
+            <span>❀</span>
+            <h3>Monday, 28 December 2026</h3>
+            <p>Wedding Date</p>
+        </div>
+
+        <div className="detail-item">
+            <span>◷</span>
+            <h3>12:00 PM – 12:30 PM</h3>
+            <p>Muhurtham</p>
+        </div>
+
+    
+
+<div className="detail-item">
+    <span>⌖</span>
+
+    <h3>Wedding Venue</h3>
+
+    <p>
+        SreeLakshmi, Kallulathil
+        <br />
+        Vadakumbad P.O.
+    </p>
+
+    
+<a
+    href="https://www.google.com/maps/dir/?api=1&destination=11.77772198843865,75.50050807505687"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="location-link"
+>
+    <FaDirections className="direction-icon" />
+    <span>View Location</span>
+</a>
+
+</div>
+
+
+    </div>
+
+    {/* Evening Function */}
+    <div className="evening-section">
+
+        <div className="flower-divider">❀</div>
+
+        <h2>Evening Function</h2>
+
+        <p>Sunday, 27 December 2026</p>
+
+        <h3>4:00 PM – 9:00 PM</h3>
+
+        <p>Venue: Our Residence</p>
+
+        <p>
+            SreeLakshmi, Kallulathil,
+            Vadakumbad P.O.
+        </p>
+
+    </div>
+
+    {/* Footer */}
+    <div className="wedding-footer">
+
+        <div className="flower-divider">❀ ❀ ❀</div>
+
+        <h2>With Love & Blessings</h2>
+
+        <p>
+            We look forward to celebrating
+            this beautiful occasion with you.
+        </p>
+
+        <h3>Sharing Happiness With</h3>
+
+        <h3>
+            Anjana · Hevin Sreerag · Relatives
+        </h3>
+
+        <div className="flower-divider">❀ ❀ ❀</div>
+
+        <p>Thank you for being part of our special day.</p>
+
+    </div>
+<p className="developed-by">
+    Developed by Ansha Pavithran
+</p>
+</div>
+
 
             )}
         </>
